@@ -3,27 +3,57 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="description" content="Trisrota Bose: ML engineer and researcher. About, contact, and portfolios in machine learning and data science.">
-<meta name="theme-color" content="#101415">
-<meta property="og:title" content="Trisrota Bose — Machine Learning &amp; Data Science">
-<meta property="og:description" content="Trisrota Bose: ML engineer and researcher. About, contact, and portfolios in machine learning and data science.">
+<meta name="description" content="Trisrota Bose — machine learning, data science, and research. Neural-network evaluation, graph learning, retrieval systems, and selected projects.">
+<meta name="theme-color" content="#17191c">
+<meta property="og:title" content="Trisrota Bose | Research &amp; Projects">
+<meta property="og:description" content="Research in neural-network evaluation, with projects in machine learning and data science.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://trisrota-commits.github.io/">
 <link rel="canonical" href="https://trisrota-commits.github.io/">
-<link rel="stylesheet" href="styles.css?v=modern1">
-<title>Trisrota Bose — Machine Learning &amp; Data Science</title>
+<link rel="stylesheet" href="styles.css?v=research1">
+<title>Trisrota Bose | Research &amp; Projects</title>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
 <div class="wrap">
-<header><a class="brand" href="index.html">Trisrota Bose<span>.</span></a><nav aria-label="Main navigation"><a href="index.html#about">About</a><a href="index.html#contact">Contact</a><a href="https://arxiv.org/abs/2612.17505">Preprint ↗</a></nav></header>
+<header><a class="brand" href="index.html">Trisrota Bose</a><nav aria-label="Main navigation"><a href="index.html#about">About</a><a href="index.html#research">Research</a><a href="index.html#publications">Publications</a><a href="index.html#work">Projects</a><a href="index.html#contact">Contact</a></nav></header>
 <main id="main">
-<section class="home-intro" aria-labelledby="name"><div class="identity"><p class="eyebrow"><span class="status-dot" aria-hidden="true"></span> Machine Learning / Data Science</p><h1 id="name">Trisrota<br><span>Bose.</span></h1><p class="intro">Models that work.<br>Experiments that hold up.</p><p class="location">Based in Würzburg, Germany</p></div><aside class="paper" aria-labelledby="paper-title"><p class="eyebrow">Research / Preprint</p><h2 id="paper-title">Predicting Neural Network Accuracy from Early Training</h2><p>Activation-Based Taylor Importance and Input Redundancy</p><p class="paper-authors">Trisrota Bose · Radu Timofte · Dmitry Ignatov</p><a class="paper-link" href="https://arxiv.org/abs/2612.17505">Read preprint <span aria-hidden="true">↗</span></a><span class="paper-id">arXiv:2612.17505</span></aside></section>
-<section class="about section" id="about" aria-labelledby="about-title"><div class="section-label"><span class="eyebrow">01 / Background</span><h2 id="about-title">About me</h2></div><div><p class="about-lead">I build machine-learning systems—and question how we measure them.</p><p>My work spans AutoML, graph learning, retrieval, and deployment. My background includes research-data pipelines at the University of Würzburg and analytics roles at EY and HighRadius.</p><p>I also contribute to <a href="https://github.com/ABrain-One/nn-gpt">NN-GPT</a>, including LoRA adapter-merging workflows with PEFT and Hugging Face Transformers.</p></div></section>
-<section class="contact" id="contact" aria-labelledby="contact-title"><div class="section-label"><span class="eyebrow">02 / Contact</span><h2 id="contact-title">Let's connect.</h2><p>ML, data science, or a good research question.</p></div><dl class="contact-details"><div><dt>Email</dt><dd>trisrota.bose@gmail.com</dd></div><div><dt>Phone</dt><dd>+49 172 4616904</dd></div></dl></section>
-<section class="choose section" id="work" aria-labelledby="choose-title"><div class="section-label"><span class="eyebrow">03 / Selected work</span><h2 id="choose-title">Two ways into my work.</h2></div><div class="actions"><a class="button primary" href="ml.html"><span class="button-content"><span class="button-kicker">Build &amp; deploy</span><strong>Machine Learning</strong><span class="button-description">Retrieval · Transformers · Computer vision</span></span><span class="button-arrow" aria-hidden="true">↗</span></a><a class="button" href="ds.html"><span class="button-content"><span class="button-kicker">Explore &amp; evaluate</span><strong>Data Science</strong><span class="button-description">Analysis · Experiment design · Evaluation</span></span><span class="button-arrow" aria-hidden="true">↗</span></a></div></section>
+<section class="profile" aria-labelledby="name">
+<h1 id="name">Trisrota Bose</h1>
+<p class="role">Machine Learning · Data Science · Research</p>
+<p>Hi, I'm Trisrota. I work on machine learning and data science, with interests in neural-network evaluation, graph learning, and retrieval-based systems. I'm interested in how we can build useful models and evaluate them reliably.</p>
+<p>Welcome to my personal website. Here you can find my research, preprint, and selected projects.</p>
+<div class="profile-links"><a href="https://github.com/trisrota-commits">GitHub ↗</a><a href="https://arxiv.org/abs/2612.17505">Read my preprint ↗</a><a href="#contact">Contact details ↓</a></div>
+</section>
+<section class="section" id="about" aria-labelledby="about-title">
+<h2 id="about-title">About</h2>
+<p>My background is in computer science at the University of Würzburg. My research examines whether measurements from the early stages of neural-network training can help predict final performance, reducing the need to fully train every candidate architecture.</p>
+<p>Alongside research, I've worked on preprocessing and validation pipelines for multimodal research data as a student assistant at the University of Würzburg. My industry experience includes analytics roles at Ernst &amp; Young and HighRadius.</p>
+<p>I also contribute to <a href="https://github.com/ABrain-One/nn-gpt">NN-GPT</a>, including automated LoRA adapter-merging workflows with PEFT and Hugging Face Transformers.</p>
+</section>
+<section class="section" id="research" aria-labelledby="research-title">
+<h2 id="research-title">Research</h2>
+<p>My recent work asks whether internal measurements from the first few training epochs add useful information beyond early accuracy alone. In our preprint, we study activation-based Taylor importance and evaluate its contribution to final-accuracy prediction using language-model and gradient-boosted-tree predictors.</p>
+<p>Across my projects, I also explore how evaluation choices affect the conclusions we draw—from graph-data splits to retrieval diagnostics. I aim to make these distinctions and limitations explicit.</p>
+<h3>Interests</h3>
+<ul class="interests"><li>Neural architecture evaluation and AutoML</li><li>Early-training signals and performance prediction</li><li>Graph learning and Transformers</li><li>Retrieval-augmented generation</li><li>Experimental design and reliable evaluation</li><li>Data preprocessing and validation</li></ul>
+</section>
+<section class="section" id="publications" aria-labelledby="publications-title">
+<h2 id="publications-title">Publications</h2>
+<article class="publication"><div class="publication-meta"><span class="badge">Preprint</span><span>December 2026</span></div><h3><a href="https://arxiv.org/abs/2612.17505">Predicting Neural Network Accuracy from Early Training: Activation-Based Taylor Importance and Input Redundancy</a></h3><p class="authors"><strong>Trisrota Bose</strong>, Radu Timofte, Dmitry Ignatov</p><p>We investigate whether activation-based Taylor importance improves predictions of final neural-network accuracy beyond early accuracy alone, with evaluations on NAS-Bench-201 and the LEMUR corpus.</p><div class="publication-links"><a href="https://arxiv.org/abs/2612.17505">arXiv ↗</a><a href="https://arxiv.org/pdf/2612.17505">PDF ↗</a></div></article>
+</section>
+<section class="section" id="work" aria-labelledby="work-title">
+<h2 id="work-title">Projects</h2>
+<p>Explore my work from an engineering or analytical perspective. Each page includes project descriptions, source code, and evaluation notes.</p>
+<div class="actions"><a class="button" href="ml.html">Machine Learning <span aria-hidden="true">↗</span></a><a class="button" href="ds.html">Data Science <span aria-hidden="true">↗</span></a></div>
+</section>
+<section class="section contact" id="contact" aria-labelledby="contact-title">
+<h2 id="contact-title">Contact</h2>
+<p>For research conversations and opportunities in machine learning or data science:</p>
+<dl class="contact-details"><div><dt>Email</dt><dd>trisrota.bose@gmail.com</dd></div><div><dt>Phone</dt><dd>+49 172 4616904</dd></div></dl>
+</section>
 </main>
-<footer><p>Trisrota Bose · Machine Learning &amp; Data Science</p><a href="https://github.com/trisrota-commits">GitHub profile ↗</a></footer>
+<footer><p>Trisrota Bose · Würzburg, Germany</p><a href="https://github.com/trisrota-commits">GitHub ↗</a></footer>
 </div>
 </body>
 </html>
